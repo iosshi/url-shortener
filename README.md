@@ -23,3 +23,19 @@ Go, PostgreSQL, `net/http`, `database/sql`, `github.com/lib/pq`
 
 ```bash
 go run .
+```
+
+## API
+
+### POST /shorten
+Принимает JSON:
+
+```json
+{"url":"https://google.com"}
+
+Возвращает JSON:
+{"url":"https://google.com","key":"abc123XYZ"}
+```
+
+### GET /go/{key}
+Делает редирект на исходную ссылку
