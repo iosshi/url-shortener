@@ -32,8 +32,9 @@ go run .
 
 ```json
 {"url":"https://google.com"}
-
+```
 Возвращает JSON:
+```json
 {"url":"https://google.com","key":"abc123XYZ"}
 ```
 
